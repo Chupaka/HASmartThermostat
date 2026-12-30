@@ -1,5 +1,5 @@
 {
-  "domain": "smart_thermostat",
+  "domain": "smart_thermostat_flexy",
   "name": "Smart thermostat Flexy",
   "codeowners": ["@ScratMan", "@Chupaka"],
   "dependencies": [],
@@ -8,5 +8,5 @@
   "iot_class": "calculated",
   "issue_tracker": "https://github.com/Chupaka/HASmartThermostat/issues",
   "requirements": [],
-  "version": "2024.6.1"
+  "version": "2026.12.31"
 }

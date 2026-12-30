@@ -3,7 +3,7 @@ clear_integral:
   description: Clears or sets the integrating part of the PID.
   target:
     entity:
-      integration: smart_thermostat
+      integration: smart_thermostat_flexy
       domain: climate
   fields:
     integral:
@@ -21,7 +21,7 @@ set_pid_mode:
   description: Selects the PID regulation auto or off.
   target:
     entity:
-      integration: smart_thermostat
+      integration: smart_thermostat_flexy
       domain: climate
   fields:
     mode:
@@ -41,7 +41,7 @@ set_pid_gain:
   description: Sets the kp, ki and kd gains for the PID.
   target:
     entity:
-      integration: smart_thermostat
+      integration: smart_thermostat_flexy
       domain: climate
   fields:
     kp:
@@ -97,7 +97,7 @@ set_preset_temp:
   description: Sets the temperature for the preset modes.
   target:
     entity:
-      integration: smart_thermostat
+      integration: smart_thermostat_flexy
       domain: climate
   fields:
     away_temp:

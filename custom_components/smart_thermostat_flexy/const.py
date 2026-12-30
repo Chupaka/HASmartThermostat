@@ -1,5 +1,5 @@
 """Constants for Smart Thermostat"""
-DOMAIN = "smart_thermostat"
+DOMAIN = "smart_thermostat_flexy"
 
 DEFAULT_NAME = "Smart Thermostat"
 DEFAULT_OUTPUT_PRECISION = 1
